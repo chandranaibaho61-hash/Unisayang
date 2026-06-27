@@ -1,0 +1,268 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+    background:
+    linear-gradient(135deg,#ffd6e8,#fff0f6);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+}
+
+
+
+/* CARD */
+
+.card{
+
+    width:380px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:
+    0 15px 35px rgba(255,100,150,.25);
+
+    position:relative;
+
+    animation:show 1s ease;
+
+}
+
+
+
+@keyframes show{
+
+from{
+
+opacity:0;
+transform:translateY(50px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+
+h1{
+
+color:#ff4f91;
+
+font-size:30px;
+
+}
+
+
+
+h2{
+
+margin:10px;
+
+color:#777;
+
+}
+
+
+
+
+/* FOTO */
+
+.photo-box{
+
+width:220px;
+height:220px;
+
+margin:20px auto;
+
+border-radius:50%;
+
+overflow:hidden;
+
+border:8px solid #ffc1da;
+
+box-shadow:
+0 0 20px #ffb3ce;
+
+}
+
+
+.photo-box img{
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+}
+
+
+
+
+.message{
+
+color:#555;
+
+line-height:1.7;
+
+font-size:15px;
+
+}
+
+
+
+.love{
+
+color:#ff4f91;
+
+font-size:22px;
+
+font-weight:bold;
+
+margin-top:15px;
+
+}
+
+
+
+
+button{
+
+margin-top:20px;
+
+padding:12px 25px;
+
+border:none;
+
+border-radius:30px;
+
+background:#ff6fa8;
+
+color:white;
+
+font-size:15px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+
+
+button:hover{
+
+background:#ff3f87;
+
+transform:scale(1.05);
+
+}
+
+
+
+
+/* FLOATING HEART */
+
+.hearts span{
+
+position:absolute;
+
+color:#ff7eb3;
+
+animation:float 8s infinite;
+
+font-size:25px;
+
+}
+
+
+
+.hearts span:nth-child(1){
+
+left:10%;
+animation-delay:0s;
+
+}
+
+.hearts span:nth-child(2){
+
+left:30%;
+animation-delay:2s;
+
+}
+
+
+.hearts span:nth-child(3){
+
+left:60%;
+animation-delay:4s;
+
+}
+
+
+.hearts span:nth-child(4){
+
+left:80%;
+animation-delay:1s;
+
+}
+
+
+.hearts span:nth-child(5){
+
+left:50%;
+animation-delay:5s;
+
+}
+
+
+
+@keyframes float{
+
+
+0%{
+
+bottom:-20px;
+opacity:0;
+
+}
+
+
+50%{
+
+opacity:1;
+
+}
+
+
+100%{
+
+bottom:100%;
+opacity:0;
+
+}
+
+
+}
